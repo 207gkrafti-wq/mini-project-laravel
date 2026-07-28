@@ -36,7 +36,7 @@
 ### Подача заявок и Отзывы
 | Подача заявки на курс | Просмотр статуса и отправка отзыва |
 | :---: | :---: |
-| <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5a41ea8d-8bc9-45c0-9cde-2846179d72db" />| <img <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/15d98db4-5892-4f99-a881-7f01ef3030a1" />|
+| <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5a41ea8d-8bc9-45c0-9cde-2846179d72db" />| <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/15d98db4-5892-4f99-a881-7f01ef3030a1" />|
 
 ---
 
